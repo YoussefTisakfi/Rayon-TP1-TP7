@@ -10,6 +10,8 @@ dependencies=["joblib","scikit-learn==1.6.1"]
 sentiment="sentiment_app.__main__:main"
 [tool.setuptools]
 packages=["sentiment_app"]
+[tool.rayon]
+mode = "individuel"
 [tool.pytest.ini_options]
 testpaths=["tests"]
 pythonpath=["."]

@@ -4,7 +4,7 @@ Application pédagogique d’analyse des retours d’une boutique de cycles et a
 
 ## Origine et périmètre
 
-Projet de référence développé avec l’aide de l’IA à partir des consignes de TP du cours d’A. Larhlimi présentes dans une archive partagée. Pour le TP7, seule une synthèse était disponible. Le dépôt contient une nouvelle implémentation, des avis synthétiques et sept fiches de révision originales. Les énoncés du cours ne sont pas publiés. Les contributions personnelles et le jeu d’or du binôme restent à documenter.
+Projet de référence développé avec l’aide de l’IA à partir des consignes de TP du cours d’A. Larhlimi présentes dans une archive partagée. Pour le TP7, seule une synthèse était disponible. Le dépôt contient une nouvelle implémentation, des avis synthétiques et sept fiches de révision originales. Les énoncés du cours ne sont pas publiés. Le jeu d’or fourni reste un exemple à remplacer par des avis personnels.
 
 ## Mesures sur le PC
 
@@ -33,16 +33,13 @@ Le script scripts/setup.ps1 regroupe les cinq premières commandes. Sur Linux ou
 
 Ouvrir [Rayon](http://localhost:8501) et [la documentation API](http://127.0.0.1:8000/docs). Essayer « la pompe fuit », « le panier est solide » et « zzqx ». Pour le lot, sélectionner data/avis_exemple.csv.
 
-## TP1 · Environnement et binôme
+## TP1 · Travail individuel
 
-Les fiches sont dans docs/cadrage. Compléter ce tableau avec les contributions réelles. Chaque membre doit réaliser ses propres commits. Le contrôle Git est ignoré dans un ZIP sans dépôt, puis vérifie les deux auteurs et les fichiers sensibles une fois le dépôt initialisé. Ne jamais ajouter .env, .venv ou les modèles binaires.
+Ce projet est déclaré en **mode individuel** sous le compte GitHub YoussefTisakfi. L’énoncé du TP1 prévoit un binôme et un commit par membre. Le contrôle adapté vérifie au moins un auteur Git dans ce dépôt. Une exécution réussie dans ce mode ne valide pas la consigne initiale de travail en binôme. L’accord de l’enseignant pour cette adaptation reste à confirmer.
 
-| Membre | Nom et GitHub | Contribution effective |
-|---|---|---|
-| A | à renseigner | à renseigner |
-| B | à renseigner | à renseigner |
+Le réglage `mode = "individuel"` figure dans la section `[tool.rayon]` de pyproject.toml. Le mode `binome`, appliqué aussi en l’absence de réglage, requiert au moins deux adresses d’auteur distinctes. Les trois contrôles Git nécessitent un historique et sont ignorés dans un ZIP sans dépôt. Les fiches sont dans docs/cadrage. Ne jamais ajouter .env, .venv ou les modèles binaires.
 
-Dans les commandes suivantes, activer l’environnement dans chaque nouveau terminal avec `.\.venv\Scripts\Activate.ps1` ou remplacer python par le chemin utilisé plus haut. requirements.lock est le relevé Windows de la partie hors RAG. Utiliser python -m pip freeze pour régénérer ce relevé sur le poste du binôme.
+Dans les commandes suivantes, activer l’environnement dans chaque nouveau terminal avec `.\.venv\Scripts\Activate.ps1` ou remplacer python par le chemin utilisé plus haut. requirements.lock est le relevé Windows de la partie hors RAG. Utiliser python -m pip freeze pour régénérer ce relevé sur le poste de travail.
 
 ## TP2 à TP5 · Expériences et qualité
 
@@ -59,7 +56,7 @@ sentiment predict "Le casque est parfait"
 python -m build --wheel
 ~~~
 
-Dans le dépôt Git, exécuter pre-commit install puis pre-commit run --all-files. Tester le refus d’un import inutilisé sur une branche de travail. Le contrôle de participation exige deux auteurs Git distincts. Il échoue tant qu’un seul auteur a contribué. La suite vérifie le projet final. Les nombres de tests intermédiaires des kits ne sont pas reproduits à l’identique.
+Dans le dépôt Git, exécuter pre-commit install puis pre-commit run --all-files. Tester le refus d’un import inutilisé sur une branche de travail. La suite vérifie le projet final. Les nombres de tests intermédiaires des kits ne sont pas reproduits à l’identique.
 
 **Allociné** — Arrêter l’API. Les commandes avec --allocine téléchargent le jeu public et peuvent prendre plusieurs minutes. Revenir à la démonstration avant les tests et relancer l’API. Le script d’évaluation doit utiliser la même source que le modèle enregistré.
 
@@ -69,7 +66,7 @@ python src/evaluate.py --allocine
 python src/train.py
 ~~~
 
-**Travail personnel du TP4** — Remplacer les exemples de data/jeu_or.csv par les 20 avis du binôme dont cinq difficiles. Conserver les erreurs, indiquer leur cause dans erreur_connue après analyse et actualiser docs/semaine4.md. La suite vérifie les échecs attendus en mode strict.
+**Travail personnel du TP4** — Remplacer les exemples de data/jeu_or.csv par 20 avis personnels dont cinq difficiles. Conserver les erreurs, indiquer leur cause dans erreur_connue après analyse et actualiser docs/semaine4.md. La suite vérifie les échecs attendus en mode strict.
 
 ## TP6 · Conteneurs
 
