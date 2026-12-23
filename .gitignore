@@ -1,0 +1,17 @@
+.env
+.venv/
+*.joblib
+models/*
+!models/metrics.json
+__pycache__/
+*.pyc
+.*_cache/
+.coverage*
+.hypothesis/
+data/chroma/
+*.egg-info/
+build/
+dist/
+!data/avis_exemple.csv
+
+documents_locaux/

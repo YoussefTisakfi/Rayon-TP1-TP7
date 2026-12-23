@@ -1,0 +1,41 @@
+{
+  "v1": {
+    "initial": {
+      "secondes": 64.56,
+      "contexte": "12.82kB",
+      "pip_cache": false
+    },
+    "apres_commentaire": {
+      "secondes": 40.19,
+      "contexte": "1.83kB",
+      "pip_cache": false
+    },
+    "octets": 602566870
+  },
+  "v2": {
+    "initial": {
+      "secondes": 98.44,
+      "contexte": "12.62kB",
+      "pip_cache": false
+    },
+    "apres_commentaire": {
+      "secondes": 2.47,
+      "contexte": "1.80kB",
+      "pip_cache": true
+    },
+    "octets": 602671222
+  },
+  "v3": {
+    "initial": {
+      "secondes": 80.26,
+      "contexte": "12.74kB",
+      "pip_cache": false
+    },
+    "apres_commentaire": {
+      "secondes": 2.42,
+      "contexte": "1.80kB",
+      "pip_cache": true
+    },
+    "octets": 586070961
+  }
+}

@@ -1,0 +1,14 @@
+{"question":"Comment choisir une approche pour la pharmacie ?","tp":"TP1"}
+{"question":"Combien de fiches de cadrage préparer ?","tp":"TP1"}
+{"question":"Quel F1 macro est demandé ?","tp":"TP2"}
+{"question":"Pourquoi séparer les données avant la vectorisation ?","tp":"TP2"}
+{"question":"Pourquoi charger le modèle au démarrage ?","tp":"TP3"}
+{"question":"Comment traiter une erreur franche du jeu d’or ?","tp":"TP4"}
+{"question":"Quelles propriétés vérifier avec hypothesis ?","tp":"TP4"}
+{"question":"Comment présenter un lot CSV ?","tp":"TP5"}
+{"question":"Quel profil active MLflow ?","tp":"TP6"}
+{"question":"Que mesure la reconstruction avec cache ?","tp":"TP6"}
+{"question":"Quel chevauchement ont les passages ?","tp":"TP7"}
+{"question":"Quelle est la température à Tanger demain ?","tp":null}
+{"question":"Comment changer une chambre à air ?","tp":null}
+{"question":"Qui a remporté le marathon de Paris ?","tp":null}

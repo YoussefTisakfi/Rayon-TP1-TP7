@@ -1,0 +1,291 @@
+review,label
+"En voyage, le freinage est excellent.",positive
+"Après deux sorties, le réglage est précis.",positive
+"Après la pose, le montage est impossible.",negative
+"Au retour de la randonnée, la pompe fonctionne bien, mais au final le pneu se dégonfle.",negative
+"En voyage, le réglage est instable.",negative
+"En voyage, la lumière est faible.",negative
+"En voyage, la sacoche prend l'eau.",negative
+"Après deux sorties, la sacoche prend l'eau.",negative
+"Sous la pluie, la sacoche est étanche.",positive
+"Sur mon vélo de ville, je suis très déçu.",negative
+"Sous la pluie, le panier est solide.",positive
+"Au retour de la randonnée, le freinage est excellent.",positive
+"Pour mon trajet quotidien, le panier est solide, mais au final le réglage est instable.",negative
+"Sur mon vélo de ville, la livraison en retard me déçoit.",negative
+"Après trois semaines, la pompe fonctionne bien.",positive
+"Sur mon vélo de ville, je recommande cet achat, mais au final le montage est impossible.",negative
+"Au retour de la randonnée, la sacoche est étanche.",positive
+"En voyage, le câble est abîmé.",negative
+"Au retour de la randonnée, la qualité est médiocre.",negative
+"En voyage, le panier est solide.",positive
+"Pour mon trajet quotidien, le réglage est précis.",positive
+"Sur la piste, le montage est facile.",positive
+"Après trois semaines, le pneu tient bien.",positive
+"Sur la piste, la qualité est excellente.",positive
+"Sur la piste, je regrette cet achat.",negative
+"Après trois semaines, je suis très déçu.",negative
+"Après deux sorties, le câble est impeccable.",positive
+"Sur mon vélo de ville, le câble est abîmé.",negative
+"Sur la piste, le câble est impeccable.",positive
+"Sur mon vélo de ville, la qualité est médiocre, mais au final je suis très satisfait.",positive
+"Après trois semaines, la lumière est faible.",negative
+"En voyage, la selle reste inconfortable, mais au final le câble est impeccable.",positive
+"Dimanche dernier, le casque est défectueux.",negative
+"Après deux sorties, la sacoche prend l'eau, mais au final le freinage est excellent.",positive
+"Après trois semaines, je regrette cet achat.",negative
+"Après la pose, le casque est parfait.",positive
+"Après deux sorties, la qualité est excellente.",positive
+"Sur la piste, je recommande cet achat.",positive
+"En voyage, la sacoche est étanche.",positive
+"Sur la piste, le freinage est excellent, mais au final la sacoche prend l'eau.",negative
+"Après la pose, le réglage est précis.",positive
+"Dimanche dernier, le freinage est mauvais.",negative
+"Après la pose, je suis très déçu.",negative
+"Dimanche dernier, la selle reste inconfortable.",negative
+"Pour mon trajet quotidien, le freinage est excellent.",positive
+"Pour mon trajet quotidien, le câble est impeccable, mais au final le pneu se dégonfle.",negative
+"Après deux sorties, la lumière est faible.",negative
+"Au retour de la randonnée, la selle reste confortable.",positive
+"Dimanche dernier, le réglage est instable.",negative
+"Sur la piste, la lumière est faible.",negative
+"Dimanche dernier, la pompe fuit.",negative
+"Pour mon trajet quotidien, le montage est impossible.",negative
+"Pour mon trajet quotidien, le freinage est mauvais.",negative
+"Après trois semaines, je recommande cet achat.",positive
+"Sur la piste, le pneu se dégonfle.",negative
+"En voyage, le montage est facile.",positive
+"Sur la piste, la selle reste inconfortable.",negative
+"En voyage, la qualité est excellente, mais au final le montage est impossible.",negative
+"Sous la pluie, la pompe fuit.",negative
+"En voyage, le casque est défectueux.",negative
+"Sous la pluie, je suis très satisfait.",positive
+"Après trois semaines, la selle reste inconfortable.",negative
+"Après la pose, la pompe fonctionne bien.",positive
+"Dimanche dernier, la sacoche est étanche.",positive
+"Après la pose, le câble est impeccable.",positive
+"Dimanche dernier, je suis très déçu.",negative
+"Dimanche dernier, je recommande cet achat.",positive
+"Au retour de la randonnée, la sacoche est étanche, mais au final je regrette cet achat.",negative
+"Au retour de la randonnée, je suis très satisfait.",positive
+"En voyage, le réglage est précis.",positive
+"Sur mon vélo de ville, la lumière est faible.",negative
+"En voyage, la selle reste confortable.",positive
+"Sous la pluie, le réglage est instable.",negative
+"Sur la piste, le freinage est mauvais.",negative
+"Après la pose, le panier est cassé.",negative
+"Après trois semaines, le pneu se dégonfle.",negative
+"Au retour de la randonnée, le casque est défectueux.",negative
+"Sur mon vélo de ville, le montage est facile.",positive
+"Après deux sorties, la pompe fonctionne bien.",positive
+"Sous la pluie, la selle reste inconfortable.",negative
+"Au retour de la randonnée, la livraison en retard me déçoit.",negative
+"Sur la piste, je suis très déçu.",negative
+"Après la pose, le panier est solide.",positive
+"Après la pose, le pneu tient bien.",positive
+"Après la pose, le casque est défectueux.",negative
+"Après trois semaines, le casque est défectueux.",negative
+"Après la pose, la qualité est médiocre.",negative
+"Pour mon trajet quotidien, la livraison rapide me plaît.",positive
+"Sous la pluie, la livraison en retard me déçoit.",negative
+"Sur mon vélo de ville, le câble est impeccable.",positive
+"Pour mon trajet quotidien, le panier est cassé, mais au final la selle reste confortable.",positive
+"Sur mon vélo de ville, le pneu se dégonfle.",negative
+"En voyage, je recommande cet achat.",positive
+"Après deux sorties, je suis très satisfait.",positive
+"Après deux sorties, la selle reste confortable.",positive
+"Sous la pluie, la livraison rapide me plaît.",positive
+"Pour mon trajet quotidien, je regrette cet achat.",negative
+"Après deux sorties, je suis très déçu.",negative
+"Pour mon trajet quotidien, je recommande cet achat.",positive
+"Sur la piste, la lumière est puissante.",positive
+"Au retour de la randonnée, la selle reste inconfortable.",negative
+"Au retour de la randonnée, le pneu tient bien.",positive
+"Après deux sorties, le pneu tient bien.",positive
+"Sur la piste, le câble est abîmé.",negative
+"Sous la pluie, le casque est défectueux.",negative
+"Sous la pluie, le pneu se dégonfle, mais au final le freinage est excellent.",positive
+"Au retour de la randonnée, le montage est impossible.",negative
+"Sur mon vélo de ville, le pneu tient bien.",positive
+"Pour mon trajet quotidien, la sacoche est étanche.",positive
+"Sur mon vélo de ville, je regrette cet achat.",negative
+"Dimanche dernier, la livraison en retard me déçoit, mais au final le panier est solide.",positive
+"En voyage, la lumière est faible, mais au final la livraison rapide me plaît.",positive
+"Pour mon trajet quotidien, je suis très déçu.",negative
+"Au retour de la randonnée, le panier est cassé.",negative
+"Sur mon vélo de ville, la lumière est puissante.",positive
+"Sur la piste, la sacoche est étanche.",positive
+"Dimanche dernier, la lumière est faible.",negative
+"Après trois semaines, la livraison rapide me plaît.",positive
+"Dimanche dernier, la pompe fonctionne bien.",positive
+"Dimanche dernier, la livraison rapide me plaît.",positive
+"Au retour de la randonnée, le panier est solide.",positive
+"Après trois semaines, la sacoche est étanche.",positive
+"Sur mon vélo de ville, je regrette cet achat, mais au final la pompe fonctionne bien.",positive
+"En voyage, la pompe fuit.",negative
+"Sur mon vélo de ville, le réglage est instable.",negative
+"Dimanche dernier, la selle reste confortable.",positive
+"En voyage, je suis très satisfait.",positive
+"Pour mon trajet quotidien, le pneu tient bien.",positive
+"Pour mon trajet quotidien, la selle reste confortable, mais au final le câble est abîmé.",negative
+"Au retour de la randonnée, la pompe fonctionne bien.",positive
+"Pour mon trajet quotidien, je suis très satisfait.",positive
+"Dimanche dernier, la qualité est médiocre.",negative
+"Au retour de la randonnée, le freinage est mauvais.",negative
+"En voyage, le panier est cassé.",negative
+"Dimanche dernier, le casque est parfait.",positive
+"Au retour de la randonnée, le montage est facile.",positive
+"En voyage, la selle reste inconfortable.",negative
+"En voyage, le freinage est mauvais.",negative
+"Après trois semaines, le réglage est instable.",negative
+"Après trois semaines, la qualité est médiocre.",negative
+"Sur la piste, le panier est cassé.",negative
+"Après trois semaines, le freinage est excellent.",positive
+"Après deux sorties, la qualité est médiocre.",negative
+"Après la pose, le montage est facile, mais au final je regrette cet achat.",negative
+"Sur la piste, la pompe fuit.",negative
+"Après trois semaines, la lumière est puissante, mais au final le montage est impossible.",negative
+"En voyage, le casque est défectueux, mais au final la pompe fonctionne bien.",positive
+"Après deux sorties, le panier est solide.",positive
+"Sous la pluie, le câble est impeccable.",positive
+"Pour mon trajet quotidien, la livraison en retard me déçoit.",negative
+"Après deux sorties, le montage est facile.",positive
+"Au retour de la randonnée, le réglage est instable.",negative
+"Pour mon trajet quotidien, la selle reste inconfortable.",negative
+"Après la pose, la livraison en retard me déçoit.",negative
+"Après trois semaines, la qualité est excellente.",positive
+"Sur la piste, la livraison en retard me déçoit.",negative
+"Après trois semaines, la lumière est puissante.",positive
+"En voyage, la livraison en retard me déçoit.",negative
+"Dimanche dernier, le freinage est excellent.",positive
+"Après la pose, la lumière est faible.",negative
+"Pour mon trajet quotidien, le câble est impeccable.",positive
+"En voyage, le pneu tient bien.",positive
+"Pour mon trajet quotidien, la pompe fuit, mais au final le panier est solide.",positive
+"Sur mon vélo de ville, la sacoche est étanche.",positive
+"Après trois semaines, le panier est solide.",positive
+"Sous la pluie, le réglage est précis.",positive
+"Après deux sorties, le réglage est instable.",negative
+"Sur mon vélo de ville, le pneu tient bien, mais au final le casque est défectueux.",negative
+"Après deux sorties, le montage est impossible.",negative
+"Sur mon vélo de ville, je suis très déçu, mais au final je recommande cet achat.",positive
+"Sous la pluie, la sacoche prend l'eau.",negative
+"Sur la piste, le réglage est précis.",positive
+"Sur mon vélo de ville, le freinage est excellent.",positive
+"En voyage, la qualité est excellente.",positive
+"Sur mon vélo de ville, la sacoche prend l'eau.",negative
+"Au retour de la randonnée, le réglage est précis.",positive
+"Sur mon vélo de ville, la livraison rapide me plaît.",positive
+"Dimanche dernier, la sacoche prend l'eau.",negative
+"Après la pose, la lumière est puissante.",positive
+"Dimanche dernier, la livraison en retard me déçoit.",negative
+"Après la pose, la selle reste inconfortable.",negative
+"Sur la piste, le réglage est instable.",negative
+"Après la pose, la sacoche prend l'eau.",negative
+"Dimanche dernier, je suis très satisfait.",positive
+"Pour mon trajet quotidien, le freinage est mauvais, mais au final la lumière est puissante.",positive
+"Sous la pluie, le réglage est instable, mais au final la pompe fonctionne bien.",positive
+"Sur mon vélo de ville, la selle reste confortable.",positive
+"Sous la pluie, le montage est facile.",positive
+"Sous la pluie, le panier est cassé.",negative
+"En voyage, la lumière est puissante.",positive
+"Après trois semaines, le câble est abîmé, mais au final le casque est parfait.",positive
+"Sur mon vélo de ville, le réglage est précis.",positive
+"Dimanche dernier, le câble est impeccable.",positive
+"Après trois semaines, la pompe fuit.",negative
+"Pour mon trajet quotidien, le panier est cassé.",negative
+"Sur la piste, le montage est impossible.",negative
+"Après trois semaines, le câble est abîmé.",negative
+"Sous la pluie, la selle reste confortable.",positive
+"Au retour de la randonnée, la livraison rapide me plaît.",positive
+"Après la pose, le câble est abîmé.",negative
+"Sur mon vélo de ville, le casque est parfait.",positive
+"Au retour de la randonnée, je suis très satisfait, mais au final la lumière est faible.",negative
+"Sous la pluie, le freinage est mauvais.",negative
+"Sous la pluie, la lumière est puissante.",positive
+"Pour mon trajet quotidien, le casque est parfait.",positive
+"Après deux sorties, je regrette cet achat.",negative
+"Après la pose, le pneu se dégonfle.",negative
+"Après la pose, je recommande cet achat.",positive
+"Sous la pluie, la lumière est faible.",negative
+"Pour mon trajet quotidien, le casque est défectueux.",negative
+"Pour mon trajet quotidien, la sacoche prend l'eau.",negative
+"Après deux sorties, la lumière est puissante.",positive
+"Pour mon trajet quotidien, la lumière est faible.",negative
+"Après trois semaines, la livraison en retard me déçoit.",negative
+"Au retour de la randonnée, la qualité est excellente.",positive
+"Sur la piste, le casque est défectueux.",negative
+"Après la pose, la pompe fuit.",negative
+"Sous la pluie, le câble est abîmé.",negative
+"Après deux sorties, le pneu se dégonfle.",negative
+"Après deux sorties, la selle reste inconfortable.",negative
+"Après deux sorties, la pompe fuit.",negative
+"Sur mon vélo de ville, le réglage est précis, mais au final la pompe fuit.",negative
+"Après la pose, le montage est facile.",positive
+"Sous la pluie, le pneu se dégonfle.",negative
+"Après deux sorties, je recommande cet achat.",positive
+"Sur mon vélo de ville, le panier est cassé.",negative
+"Après deux sorties, la sacoche est étanche.",positive
+"Sous la pluie, le casque est parfait.",positive
+"Au retour de la randonnée, le casque est parfait.",positive
+"Après la pose, la selle reste confortable.",positive
+"Après deux sorties, la livraison rapide me plaît.",positive
+"Sur mon vélo de ville, la selle reste inconfortable.",negative
+"Au retour de la randonnée, la lumière est puissante.",positive
+"Dimanche dernier, le pneu se dégonfle.",negative
+"Sur la piste, le freinage est excellent.",positive
+"Après trois semaines, le réglage est précis.",positive
+"Pour mon trajet quotidien, la pompe fuit.",negative
+"Sur la piste, je suis très satisfait.",positive
+"Sur la piste, la pompe fonctionne bien.",positive
+"Au retour de la randonnée, je recommande cet achat.",positive
+"En voyage, le pneu se dégonfle.",negative
+"Sous la pluie, la qualité est médiocre.",negative
+"Sur mon vélo de ville, le panier est solide.",positive
+"Après trois semaines, la livraison rapide me plaît, mais au final la sacoche prend l'eau.",negative
+"Sous la pluie, le montage est impossible.",negative
+"Sur la piste, le montage est impossible, mais au final le pneu tient bien.",positive
+"Sous la pluie, je recommande cet achat.",positive
+"Sous la pluie, je regrette cet achat.",negative
+"Après trois semaines, le panier est cassé.",negative
+"Après la pose, le réglage est instable.",negative
+"Dimanche dernier, le montage est impossible.",negative
+"En voyage, le casque est parfait.",positive
+"Sur la piste, le casque est parfait.",positive
+"Au retour de la randonnée, je suis très déçu.",negative
+"En voyage, la qualité est médiocre.",negative
+"Sous la pluie, la qualité est excellente.",positive
+"Après deux sorties, le casque est défectueux.",negative
+"Après la pose, la livraison rapide me plaît.",positive
+"Après la pose, je suis très satisfait.",positive
+"Après trois semaines, le freinage est mauvais.",negative
+"Dimanche dernier, la lumière est puissante.",positive
+"Après trois semaines, le câble est impeccable.",positive
+"Après deux sorties, le panier est cassé.",negative
+"Sur mon vélo de ville, le freinage est mauvais.",negative
+"Après deux sorties, la livraison en retard me déçoit.",negative
+"Sur la piste, la livraison rapide me plaît.",positive
+"Dimanche dernier, la qualité est excellente.",positive
+"Après la pose, la qualité est excellente.",positive
+"Dimanche dernier, le câble est abîmé.",negative
+"Après trois semaines, je suis très satisfait.",positive
+"Après trois semaines, le montage est facile.",positive
+"Sur la piste, le panier est solide.",positive
+"Sous la pluie, le pneu tient bien.",positive
+"Dimanche dernier, le réglage est précis.",positive
+"Dimanche dernier, je regrette cet achat.",negative
+"Après deux sorties, le freinage est mauvais.",negative
+"Sur la piste, la selle reste confortable.",positive
+"Sur la piste, la qualité est médiocre.",negative
+"Sous la pluie, je suis très déçu.",negative
+"Au retour de la randonnée, la pompe fuit.",negative
+"Après trois semaines, la selle reste confortable.",positive
+"Dimanche dernier, le panier est cassé.",negative
+"Après deux sorties, le câble est abîmé.",negative
+"Pour mon trajet quotidien, la qualité est excellente.",positive
+"Au retour de la randonnée, le câble est abîmé.",negative
+"Dimanche dernier, le montage est facile.",positive
+"Après la pose, le freinage est excellent.",positive
+"Sur mon vélo de ville, le casque est parfait, mais au final la qualité est médiocre.",negative
+"Sur mon vélo de ville, la qualité est excellente.",positive
+"Dimanche dernier, le pneu tient bien.",positive

@@ -1,0 +1,193 @@
+{
+  "chunks": 24,
+  "retraits": 0,
+  "index_s": 0.105,
+  "rappel": 1.0,
+  "min_in": 0.66316,
+  "max_out": 0.56589,
+  "mediane_ms": 9.03,
+  "questions": [
+    {
+      "question": "Comment choisir une approche pour la pharmacie ?",
+      "tp": "TP1",
+      "top": 0.79608,
+      "sources": [
+        "TP1_fiche.md@0",
+        "TP1_fiche.md@2",
+        "TP1_fiche.md@1",
+        "TP4_fiche.md@2"
+      ],
+      "retrouve": true,
+      "ms": 9.01
+    },
+    {
+      "question": "Combien de fiches de cadrage préparer ?",
+      "tp": "TP1",
+      "top": 0.79551,
+      "sources": [
+        "TP1_fiche.md@1",
+        "TP2_fiche.md@3",
+        "TP2_fiche.md@0",
+        "TP1_fiche.md@2"
+      ],
+      "retrouve": true,
+      "ms": 8.78
+    },
+    {
+      "question": "Quel F1 macro est demandé ?",
+      "tp": "TP2",
+      "top": 0.86799,
+      "sources": [
+        "TP2_fiche.md@1",
+        "TP1_fiche.md@1",
+        "TP1_fiche.md@2",
+        "TP2_fiche.md@2"
+      ],
+      "retrouve": true,
+      "ms": 9.08
+    },
+    {
+      "question": "Pourquoi séparer les données avant la vectorisation ?",
+      "tp": "TP2",
+      "top": 0.8005,
+      "sources": [
+        "TP2_fiche.md@0",
+        "TP2_fiche.md@2",
+        "TP2_fiche.md@3",
+        "TP1_fiche.md@3"
+      ],
+      "retrouve": true,
+      "ms": 9.43
+    },
+    {
+      "question": "Pourquoi charger le modèle au démarrage ?",
+      "tp": "TP3",
+      "top": 0.83442,
+      "sources": [
+        "TP3_fiche.md@0",
+        "TP6_fiche.md@3",
+        "TP4_fiche.md@3",
+        "TP6_fiche.md@1"
+      ],
+      "retrouve": true,
+      "ms": 9.04
+    },
+    {
+      "question": "Comment traiter une erreur franche du jeu d’or ?",
+      "tp": "TP4",
+      "top": 0.88162,
+      "sources": [
+        "TP4_fiche.md@1",
+        "TP2_fiche.md@2",
+        "TP7_fiche.md@1",
+        "TP4_fiche.md@2"
+      ],
+      "retrouve": true,
+      "ms": 9.81
+    },
+    {
+      "question": "Quelles propriétés vérifier avec hypothesis ?",
+      "tp": "TP4",
+      "top": 0.88128,
+      "sources": [
+        "TP4_fiche.md@0",
+        "TP2_fiche.md@2",
+        "TP1_fiche.md@2",
+        "TP1_fiche.md@1"
+      ],
+      "retrouve": true,
+      "ms": 8.96
+    },
+    {
+      "question": "Comment présenter un lot CSV ?",
+      "tp": "TP5",
+      "top": 0.88873,
+      "sources": [
+        "TP5_fiche.md@0",
+        "TP5_fiche.md@1",
+        "TP1_fiche.md@2",
+        "TP2_fiche.md@3"
+      ],
+      "retrouve": true,
+      "ms": 9.39
+    },
+    {
+      "question": "Quel profil active MLflow ?",
+      "tp": "TP6",
+      "top": 0.85482,
+      "sources": [
+        "TP6_fiche.md@0",
+        "TP5_fiche.md@2",
+        "TP2_fiche.md@3",
+        "TP1_fiche.md@3"
+      ],
+      "retrouve": true,
+      "ms": 8.89
+    },
+    {
+      "question": "Que mesure la reconstruction avec cache ?",
+      "tp": "TP6",
+      "top": 0.87345,
+      "sources": [
+        "TP6_fiche.md@1",
+        "TP2_fiche.md@3",
+        "TP6_fiche.md@3",
+        "TP2_fiche.md@2"
+      ],
+      "retrouve": true,
+      "ms": 9.0
+    },
+    {
+      "question": "Quel chevauchement ont les passages ?",
+      "tp": "TP7",
+      "top": 0.66316,
+      "sources": [
+        "TP7_fiche.md@0",
+        "TP1_fiche.md@1",
+        "TP4_fiche.md@0",
+        "TP2_fiche.md@2"
+      ],
+      "retrouve": true,
+      "ms": 9.09
+    },
+    {
+      "question": "Quelle est la température à Tanger demain ?",
+      "tp": null,
+      "top": 0.56589,
+      "sources": [
+        "TP3_fiche.md@1",
+        "TP1_fiche.md@1",
+        "TP7_fiche.md@0",
+        "TP5_fiche.md@1"
+      ],
+      "retrouve": null,
+      "ms": 9.35
+    },
+    {
+      "question": "Comment changer une chambre à air ?",
+      "tp": null,
+      "top": 0.56452,
+      "sources": [
+        "TP1_fiche.md@1",
+        "TP6_fiche.md@1",
+        "TP1_fiche.md@3",
+        "TP6_fiche.md@3"
+      ],
+      "retrouve": null,
+      "ms": 8.86
+    },
+    {
+      "question": "Qui a remporté le marathon de Paris ?",
+      "tp": null,
+      "top": 0.54887,
+      "sources": [
+        "TP4_fiche.md@1",
+        "TP2_fiche.md@1",
+        "TP7_fiche.md@0",
+        "TP6_fiche.md@0"
+      ],
+      "retrouve": null,
+      "ms": 9.02
+    }
+  ]
+}

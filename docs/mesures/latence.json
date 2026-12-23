@@ -1,0 +1,38 @@
+[
+  [
+    "Un index sert à accélérer les recherches et les tri des données dans un système de gestion de base de données.",
+    {
+      "prompt_tokens": 27,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens": 27,
+      "total_tokens": 54
+    },
+    21.955
+  ],
+  [
+    "Un index sert à accélérer les recherches et les triés dans une base de données en permettant des accès plus rapides aux données.",
+    {
+      "prompt_tokens": 27,
+      "prompt_tokens_details": {
+        "cached_tokens": 26
+      },
+      "completion_tokens": 33,
+      "total_tokens": 60
+    },
+    2.484
+  ],
+  [
+    "Un index sert à accélérer les recherches et les triés dans une base de données en permettant des accès plus rapides aux données.",
+    {
+      "prompt_tokens": 27,
+      "prompt_tokens_details": {
+        "cached_tokens": 26
+      },
+      "completion_tokens": 33,
+      "total_tokens": 60
+    },
+    2.458
+  ]
+]

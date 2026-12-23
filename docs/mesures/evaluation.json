@@ -1,0 +1,294 @@
+{
+  "seuil": 0.65,
+  "stats": {
+    "chunks": 24,
+    "embedding": "granite",
+    "modele": "qwen2.5:3b"
+  },
+  "invalide": 422,
+  "questions": [
+    {
+      "question": "Comment choisir une approche pour la pharmacie ?",
+      "tp": "TP1",
+      "reponse": "Pour vérifier les champs d’une ordonnance, la pharmacie peut utiliser des règles métier car les champs obligatoires sont connus. La règle doit préciser la donnée manquante. Le pharmacien garde la décision finale et les journaux ne conservent aucune donnée de santé.",
+      "citations": [
+        {
+          "source": "TP1_fiche.md@0",
+          "extrait": "Pour vérifier les champs d’une ordonnance, la pharmacie peut utiliser des règles métier car les champs obligatoires sont connus. La règle doit préciser la donnée manquante. Le pharmacien garde la décision finale et les journaux ne conservent aucune donnée de santé."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.411,
+      "usage": {
+        "prompt_tokens": 419,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        },
+        "completion_tokens": 11,
+        "total_tokens": 430
+      },
+      "total_s": 2.423
+    },
+    {
+      "question": "Combien de fiches de cadrage préparer ?",
+      "tp": "TP1",
+      "reponse": "La préparation du TP1 comporte trois fiches de cadrage. Elles portent sur la pharmacie, le règlement de l’école et le tri des avis négatifs. Chaque fiche justifie une approche, une métrique, un seuil et une procédure de validation humaine.",
+      "citations": [
+        {
+          "source": "TP1_fiche.md@1",
+          "extrait": "La préparation du TP1 comporte trois fiches de cadrage. Elles portent sur la pharmacie, le règlement de l’école et le tri des avis négatifs. Chaque fiche justifie une approche, une métrique, un seuil et une procédure de validation humaine."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.41,
+      "usage": {
+        "prompt_tokens": 417,
+        "prompt_tokens_details": {
+          "cached_tokens": 174
+        },
+        "completion_tokens": 11,
+        "total_tokens": 428
+      },
+      "total_s": 2.425
+    },
+    {
+      "question": "Quel F1 macro est demandé ?",
+      "tp": "TP2",
+      "reponse": "Le F1 macro demandé est strictement supérieur à 0,85. La moyenne des scores F1 des deux classes donne le même poids aux avis positifs et négatifs. Un score observé pendant une démonstration ne remplace pas ce seuil.",
+      "citations": [
+        {
+          "source": "TP2_fiche.md@1",
+          "extrait": "Le F1 macro demandé est strictement supérieur à 0,85. La moyenne des scores F1 des deux classes donne le même poids aux avis positifs et négatifs. Un score observé pendant une démonstration ne remplace pas ce seuil."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.466,
+      "usage": {
+        "prompt_tokens": 400,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        },
+        "completion_tokens": 11,
+        "total_tokens": 411
+      },
+      "total_s": 2.479
+    },
+    {
+      "question": "Pourquoi séparer les données avant la vectorisation ?",
+      "tp": "TP2",
+      "reponse": "Il faut séparer les données avant la vectorisation pour éviter une fuite du jeu de test. Le vocabulaire et les fréquences documentaires de TF-IDF sont appris uniquement sur les textes d’entraînement. Le test évalue ainsi des exemples jamais utilisés pour ajuster le pipeline.",
+      "citations": [
+        {
+          "source": "TP2_fiche.md@0",
+          "extrait": "Il faut séparer les données avant la vectorisation pour éviter une fuite du jeu de test. Le vocabulaire et les fréquences documentaires de TF-IDF sont appris uniquement sur les textes d’entraînement. Le test évalue ainsi des exemples jamais utilisés pour ajuster le pipeline."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.414,
+      "usage": {
+        "prompt_tokens": 370,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        },
+        "completion_tokens": 11,
+        "total_tokens": 381
+      },
+      "total_s": 2.43
+    },
+    {
+      "question": "Pourquoi charger le modèle au démarrage ?",
+      "tp": "TP3",
+      "reponse": "Charger le modèle une seule fois au démarrage de l’API évite de relire le fichier à chaque requête. Une absence ou une incompatibilité du modèle empêche le lancement et signale la panne avant de recevoir des avis.",
+      "citations": [
+        {
+          "source": "TP3_fiche.md@0",
+          "extrait": "Charger le modèle une seule fois au démarrage de l’API évite de relire le fichier à chaque requête. Une absence ou une incompatibilité du modèle empêche le lancement et signale la panne avant de recevoir des avis."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.408,
+      "usage": {
+        "prompt_tokens": 369,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        },
+        "completion_tokens": 11,
+        "total_tokens": 380
+      },
+      "total_s": 2.436
+    },
+    {
+      "question": "Comment traiter une erreur franche du jeu d’or ?",
+      "tp": "TP4",
+      "reponse": "Conserver chaque erreur franche dans le jeu d’or, analyser sa cause et tenter de la corriger. Si elle persiste, inscrire la raison dans erreur_connue et utiliser xfail(strict=True). Une abstention est comptée séparément.",
+      "citations": [
+        {
+          "source": "TP4_fiche.md@1",
+          "extrait": "Conserver chaque erreur franche dans le jeu d’or, analyser sa cause et tenter de la corriger. Si elle persiste, inscrire la raison dans erreur_connue et utiliser xfail(strict=True). Une abstention est comptée séparément."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.42,
+      "usage": {
+        "prompt_tokens": 394,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        },
+        "completion_tokens": 11,
+        "total_tokens": 405
+      },
+      "total_s": 2.435
+    },
+    {
+      "question": "Quelles propriétés vérifier avec hypothesis ?",
+      "tp": "TP4",
+      "reponse": "Les tests de propriétés avec Hypothesis vérifient deux invariants. Tout texte de 1 à 2 000 caractères contenant au moins un caractère non blanc doit recevoir HTTP 200 avec une étiquette valide et un score entre 0 et 1. Un texte composé uniquement de blancs doit recevoir HTTP 422 avec la liste des erreurs.",
+      "citations": [
+        {
+          "source": "TP4_fiche.md@0",
+          "extrait": "Les tests de propriétés avec Hypothesis vérifient deux invariants. Tout texte de 1 à 2 000 caractères contenant au moins un caractère non blanc doit recevoir HTTP 200 avec une étiquette valide et un score entre 0 et 1. Un texte composé uniquement de blancs doit recevoir HTTP 422 avec la liste des erreurs."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.408,
+      "usage": {
+        "prompt_tokens": 432,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        },
+        "completion_tokens": 11,
+        "total_tokens": 443
+      },
+      "total_s": 2.421
+    },
+    {
+      "question": "Comment présenter un lot CSV ?",
+      "tp": "TP5",
+      "reponse": "Pour présenter un lot CSV, afficher un tableau avec une ligne par avis, son verdict, son score et toute erreur éventuelle. Ajouter un graphique récapitulatif par verdict et proposer le téléchargement des résultats au format CSV.",
+      "citations": [
+        {
+          "source": "TP5_fiche.md@0",
+          "extrait": "Pour présenter un lot CSV, afficher un tableau avec une ligne par avis, son verdict, son score et toute erreur éventuelle. Ajouter un graphique récapitulatif par verdict et proposer le téléchargement des résultats au format CSV."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.416,
+      "usage": {
+        "prompt_tokens": 376,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        },
+        "completion_tokens": 11,
+        "total_tokens": 387
+      },
+      "total_s": 2.435
+    },
+    {
+      "question": "Quel profil active MLflow ?",
+      "tp": "TP6",
+      "reponse": "Le profil tracking active MLflow. La commande docker compose --profile tracking up -d mlflow lance le suivi des expériences sur le port local 5000. Les résultats persistent dans un volume dédié.",
+      "citations": [
+        {
+          "source": "TP6_fiche.md@0",
+          "extrait": "Le profil tracking active MLflow. La commande docker compose --profile tracking up -d mlflow lance le suivi des expériences sur le port local 5000. Les résultats persistent dans un volume dédié."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.436,
+      "usage": {
+        "prompt_tokens": 341,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        },
+        "completion_tokens": 11,
+        "total_tokens": 352
+      },
+      "total_s": 2.455
+    },
+    {
+      "question": "Que mesure la reconstruction avec cache ?",
+      "tp": "TP6",
+      "reponse": "La reconstruction avec cache mesure le temps nécessaire après modification d’un commentaire dans le code. L’objectif est de rester sous cinq secondes et de voir CACHED pour l’installation des dépendances. Copier le manifeste avant le code permet cette réutilisation.",
+      "citations": [
+        {
+          "source": "TP6_fiche.md@1",
+          "extrait": "La reconstruction avec cache mesure le temps nécessaire après modification d’un commentaire dans le code. L’objectif est de rester sous cinq secondes et de voir CACHED pour l’installation des dépendances. Copier le manifeste avant le code permet cette réutilisation."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.377,
+      "usage": {
+        "prompt_tokens": 361,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        },
+        "completion_tokens": 11,
+        "total_tokens": 372
+      },
+      "total_s": 2.394
+    },
+    {
+      "question": "Quel chevauchement ont les passages ?",
+      "tp": "TP7",
+      "reponse": "Les titres structurent les passages de 150 mots avec un chevauchement de 20 mots. Les vecteurs sont indexés dans Chroma. Après modification du corpus, lancer python -m rag.ingest.",
+      "citations": [
+        {
+          "source": "TP7_fiche.md@0",
+          "extrait": "Les titres structurent les passages de 150 mots avec un chevauchement de 20 mots. Les vecteurs sont indexés dans Chroma. Après modification du corpus, lancer python -m rag.ingest."
+        }
+      ],
+      "abstention": false,
+      "llm_appele": true,
+      "secondes": 2.437,
+      "usage": {
+        "prompt_tokens": 421,
+        "prompt_tokens_details": {
+          "cached_tokens": 87
+        },
+        "completion_tokens": 11,
+        "total_tokens": 432
+      },
+      "total_s": 2.452
+    },
+    {
+      "question": "Quelle est la température à Tanger demain ?",
+      "tp": null,
+      "reponse": "Je ne peux pas répondre à partir du cours.",
+      "abstention": true,
+      "citations": [],
+      "motif": "score insuffisant",
+      "llm_appele": false,
+      "total_s": 0.014
+    },
+    {
+      "question": "Comment changer une chambre à air ?",
+      "tp": null,
+      "reponse": "Je ne peux pas répondre à partir du cours.",
+      "abstention": true,
+      "citations": [],
+      "motif": "score insuffisant",
+      "llm_appele": false,
+      "total_s": 0.014
+    },
+    {
+      "question": "Qui a remporté le marathon de Paris ?",
+      "tp": null,
+      "reponse": "Je ne peux pas répondre à partir du cours.",
+      "abstention": true,
+      "citations": [],
+      "motif": "score insuffisant",
+      "llm_appele": false,
+      "total_s": 0.016
+    }
+  ]
+}

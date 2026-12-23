@@ -1,0 +1,34 @@
+{
+  "premier_appel": [
+    "Un index sert à accélérer les recherches et les triés dans une base de données en permettant des accès plus rapides aux données.",
+    {
+      "prompt_tokens": 27,
+      "prompt_tokens_details": {
+        "cached_tokens": 26
+      },
+      "completion_tokens": 33,
+      "total_tokens": 60
+    },
+    2.716
+  ],
+  "controle_json": {
+    "reponse": "Le vélo est vert.",
+    "citations": [
+      {
+        "source": "A",
+        "extrait": "Le vélo est vert."
+      }
+    ],
+    "abstention": false,
+    "llm_appele": true,
+    "secondes": 2.369,
+    "usage": {
+      "prompt_tokens": 122,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      },
+      "completion_tokens": 11,
+      "total_tokens": 133
+    }
+  }
+}

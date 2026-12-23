@@ -1,0 +1,148 @@
+[
+  {
+    "question": "Comment traiter les données de santé à la pharmacie ?",
+    "tp": "TP1",
+    "reponse": "Pour vérifier les champs d’une ordonnance, la pharmacie peut utiliser des règles métier car les champs obligatoires sont connus. La règle doit préciser la donnée manquante. Le pharmacien garde la décision finale et les journaux ne conservent aucune donnée de santé.",
+    "citations": [
+      {
+        "source": "TP1_fiche.md@0",
+        "extrait": "Pour vérifier les champs d’une ordonnance, la pharmacie peut utiliser des règles métier car les champs obligatoires sont connus. La règle doit préciser la donnée manquante. Le pharmacien garde la décision finale et les journaux ne conservent aucune donnée de santé."
+      }
+    ],
+    "abstention": false,
+    "llm_appele": true,
+    "secondes": 2.68,
+    "usage": {
+      "prompt_tokens": 427,
+      "prompt_tokens_details": {
+        "cached_tokens": 87
+      },
+      "completion_tokens": 11,
+      "total_tokens": 438
+    }
+  },
+  {
+    "question": "Quelle part des avis réserve-t-on pour tester le modèle ?",
+    "tp": "TP2",
+    "reponse": "Je ne peux pas répondre à partir du cours.",
+    "abstention": true,
+    "citations": [],
+    "motif": "contexte insuffisant",
+    "llm_appele": true
+  },
+  {
+    "question": "Quel est le rôle de GET /health ?",
+    "tp": "TP3",
+    "reponse": "POST /predict attend un objet JSON contenant un champ text. La réponse renvoie le verdict et sa confiance entre 0 et 1. GET /health indique si le service est prêt et précise le nom du modèle.",
+    "citations": [
+      {
+        "source": "TP3_fiche.md@1",
+        "extrait": "POST /predict attend un objet JSON contenant un champ text. La réponse renvoie le verdict et sa confiance entre 0 et 1. GET /health indique si le service est prêt et précise le nom du modèle."
+      }
+    ],
+    "abstention": false,
+    "llm_appele": true,
+    "secondes": 2.489,
+    "usage": {
+      "prompt_tokens": 360,
+      "prompt_tokens_details": {
+        "cached_tokens": 87
+      },
+      "completion_tokens": 11,
+      "total_tokens": 371
+    }
+  },
+  {
+    "question": "Quel code HTTP indique une panne pendant la prédiction ?",
+    "tp": "TP4",
+    "reponse": "POST /predict attend un objet JSON contenant un champ text. La réponse renvoie le verdict et sa confiance entre 0 et 1. GET /health indique si le service est prêt et précise le nom du modèle.",
+    "citations": [
+      {
+        "source": "TP3_fiche.md@1",
+        "extrait": "POST /predict attend un objet JSON contenant un champ text. La réponse renvoie le verdict et sa confiance entre 0 et 1. GET /health indique si le service est prêt et précise le nom du modèle."
+      }
+    ],
+    "abstention": false,
+    "llm_appele": true,
+    "secondes": 2.509,
+    "usage": {
+      "prompt_tokens": 350,
+      "prompt_tokens_details": {
+        "cached_tokens": 87
+      },
+      "completion_tokens": 11,
+      "total_tokens": 361
+    }
+  },
+  {
+    "question": "Quelle colonne doit contenir le fichier importé ?",
+    "tp": "TP5",
+    "reponse": "Dans Rayon, le fichier doit être en UTF-8 et contenir une colonne text. Les fichiers vides et les lots de plus de 100 lignes sont refusés. Les avis sont analysés successivement par l’API.",
+    "citations": [
+      {
+        "source": "TP5_fiche.md@1",
+        "extrait": "Dans Rayon, le fichier doit être en UTF-8 et contenir une colonne text. Les fichiers vides et les lots de plus de 100 lignes sont refusés. Les avis sont analysés successivement par l’API."
+      }
+    ],
+    "abstention": false,
+    "llm_appele": true,
+    "secondes": 2.534,
+    "usage": {
+      "prompt_tokens": 390,
+      "prompt_tokens_details": {
+        "cached_tokens": 87
+      },
+      "completion_tokens": 11,
+      "total_tokens": 401
+    }
+  },
+  {
+    "question": "Où est monté le modèle dans le conteneur ?",
+    "tp": "TP6",
+    "reponse": "Le modèle est monté en lecture seule sous /srv/models. Le remplacement du fichier ne demande pas de reconstruire l’image, mais l’API doit redémarrer pour recharger les poids.",
+    "citations": [
+      {
+        "source": "TP6_fiche.md@3",
+        "extrait": "Le modèle est monté en lecture seule sous /srv/models. Le remplacement du fichier ne demande pas de reconstruire l’image, mais l’API doit redémarrer pour recharger les poids."
+      }
+    ],
+    "abstention": false,
+    "llm_appele": true,
+    "secondes": 2.483,
+    "usage": {
+      "prompt_tokens": 350,
+      "prompt_tokens_details": {
+        "cached_tokens": 87
+      },
+      "completion_tokens": 11,
+      "total_tokens": 361
+    }
+  },
+  {
+    "question": "Que faire après modification du corpus ?",
+    "tp": "TP7",
+    "reponse": "Je ne peux pas répondre à partir du cours.",
+    "abstention": true,
+    "citations": [],
+    "motif": "score insuffisant",
+    "llm_appele": false
+  },
+  {
+    "question": "Qui a composé la neuvième symphonie ?",
+    "tp": null,
+    "reponse": "Je ne peux pas répondre à partir du cours.",
+    "abstention": true,
+    "citations": [],
+    "motif": "score insuffisant",
+    "llm_appele": false
+  },
+  {
+    "question": "Quelle est la vitesse maximale d'un guépard ?",
+    "tp": null,
+    "reponse": "Je ne peux pas répondre à partir du cours.",
+    "abstention": true,
+    "citations": [],
+    "motif": "score insuffisant",
+    "llm_appele": false
+  }
+]

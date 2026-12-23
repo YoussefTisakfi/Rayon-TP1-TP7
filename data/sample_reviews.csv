@@ -1,0 +1,11 @@
+review,label
+"En voyage, le freinage est excellent.",positive
+"Après deux sorties, le réglage est précis.",positive
+"Après la pose, le montage est impossible.",negative
+"Au retour de la randonnée, la pompe fonctionne bien, mais au final le pneu se dégonfle.",negative
+"En voyage, le réglage est instable.",negative
+"En voyage, la lumière est faible.",negative
+"En voyage, la sacoche prend l'eau.",negative
+"Après deux sorties, la sacoche prend l'eau.",negative
+"Sous la pluie, la sacoche est étanche.",positive
+"Sur mon vélo de ville, je suis très déçu.",negative
