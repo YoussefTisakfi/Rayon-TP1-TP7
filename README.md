@@ -66,7 +66,7 @@ python src/evaluate.py --allocine
 python src/train.py
 ~~~
 
-**Travail personnel du TP4** — Remplacer les exemples de data/jeu_or.csv par 20 avis personnels dont cinq difficiles. Conserver les erreurs, indiquer leur cause dans erreur_connue après analyse et actualiser docs/semaine4.md. La suite vérifie les échecs attendus en mode strict.
+**Travail personnel du TP4** — Remplacer les exemples de data/jeu_or.csv par 20 avis personnels dont cinq difficiles. Conserver les erreurs, indiquer leur cause dans erreur_connue après analyse et actualiser docs/semaine4.md. Les erreurs déclarées utilisent le mode strict. Pour les deux cas corrigés, decision_requise vaut oui afin de vérifier le verdict exact, y compris en cas de baisse de confiance. Les 36 avis de data/avis_contrastes.csv enrichissent seulement l’entraînement du modèle de démonstration.
 
 ## TP6 · Conteneurs
 

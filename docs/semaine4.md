@@ -18,11 +18,18 @@ Cette implémentation inclut dès le départ deux protections du TP. Une chaîne
 | 0,60 | 87,9 % | 96,1 % | 7 | 5 |
 | 0,65 | 84,5 % | 100 % | 9 | 7 |
 
-Avec un objectif de relecture limité à environ un avis sur huit, 0,60 envoie 7/58 avis au conseiller. Cette contrainte est une hypothèse de conception. À 0,65 on écarte aussi les deux erreurs restantes sur cet échantillon. Il faudra confirmer le réglage sur des avis indépendants car la courbe a été consultée sur le test. Le mot « zzz » donne un vecteur nul et une confiance de 0,5096 issue de l’interception de la régression.
+Avec un objectif de relecture limité à environ un avis sur huit, 0,60 envoie 7/58 avis au conseiller. Cette contrainte est une hypothèse de conception. À 0,65 on écarte aussi les deux erreurs restantes sur cet échantillon. Il faudra confirmer le réglage sur des avis indépendants car la courbe a été consultée sur le test. Le mot « zzz » donne un vecteur nul et une confiance de 0,5116 issue de l’interception de la régression.
 
 ## Jeu d’exemple
 
-17 décisions justes, une abstention et deux erreurs déclarées. La négation « loin d’être parfait » et la résolution d’un problème après un montage impossible sont mal comprises. Les tests xfail stricts signaleront toute amélioration qui rend ces annotations obsolètes. Le binôme doit écrire son jeu d’or et recalculer ce bilan.
+Le premier modèle rendait 17 décisions justes, une abstention et deux erreurs. Après enrichissement de l’entraînement, on obtient **19 décisions justes, une abstention et aucune erreur franche** sur les mêmes 20 avis. Le commentaire ironique sur la crevaison reste à relire.
+
+| Cas | Ancien verdict | Nouveau verdict | Confiance actuelle |
+|---|---|---|---:|
+| Casque loin d’être parfait | Positif | Négatif | 75,46 % |
+| Montage impossible suivi d’une réparation gratuite | Négatif | Positif | 63,32 % |
+
+Les textes et les étiquettes attendues sont inchangés. Pour ces deux régressions, la colonne decision_requise vaut oui et le test refuse aussi une abstention. Le jeu a guidé la mise au point des exemples de négation et de dépannage. Ce bilan décrit une vérification de régression et ne mesure pas la performance sur de nouveaux avis.
 
 ## Analyse statique
 

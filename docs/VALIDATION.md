@@ -4,8 +4,8 @@ Exécution locale sous Windows avec Python 3.11.9. Les mesures portent sur cette
 
 | Contrôle | Résultat |
 |---|---|
-| Jeu de démonstration | 290 lignes uniques, deux classes de 145 |
-| Suite complète hors dépôt Git | 140 réussites, 3 tests Git ignorés, 2 erreurs connues attendues |
+| Jeu de démonstration | 290 lignes uniques, deux classes de 145, puis 36 exemples supplémentaires pour l’entraînement seul |
+| Suite complète hors dépôt Git | 142 réussites, 3 tests Git ignorés en l’absence d’historique |
 | Couverture des instructions de api/ | 61/61 |
 | Tests API et conformité TP6 | 32 réussites |
 | Tests TP7 simulés | 15 contrôles simulés et 7 tests de citations réussis |

@@ -29,6 +29,15 @@ def split(real=False):
 
 def experience(real=False):
     x, t, y, v = split(real)
+    if not real:
+        # Ces exemples supplémentaires ne changent ni le découpage ni le test.
+        extra = pd.read_csv(ROOT / "data/avis_contrastes.csv")
+        if not extra.review.is_unique or set(extra.review).intersection(x):
+            raise ValueError("Doublon dans les avis d'entraînement")
+        if set(extra.review).intersection(t):
+            raise ValueError("Un avis de test figure dans les exemples supplémentaires")
+        x = pd.concat([x, extra.review], ignore_index=True)
+        y = pd.concat([y, extra.label], ignore_index=True)
     model = make_pipeline(
         TfidfVectorizer(ngram_range=(1, 2), strip_accents="unicode", sublinear_tf=True),
         LogisticRegression(C=4, random_state=42, max_iter=800),

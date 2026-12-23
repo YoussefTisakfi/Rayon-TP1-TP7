@@ -9,7 +9,7 @@ Les unigrammes et bigrammes identifient bien des expressions locales, mais la r�
 | Rayon | 58 | 0,8793 | 0,8966 |
 | Allociné, partition validation redécoupée | 3 983 | 0,92 | 0,90 |
 
-Les valeurs Allociné sont arrondies au centième. Les doublons exacts sont écartés avant le découpage stratifié 80/20 de graine 42. Le vectoriseur apprend uniquement sur le lot d’entraînement. Les mêmes tournures réapparaissent dans plusieurs contextes synthétiques, ce qui facilite le test. Les domaines diffèrent, donc le résultat cinéma ne mesure pas la qualité du tri en boutique.
+Les valeurs Allociné sont arrondies au centième. Les doublons exacts sont écartés avant le découpage stratifié 80/20 de graine 42. Pour Rayon, 36 avis contrastés (18 de chaque classe) complètent les 232 avis d’entraînement après le découpage. Ils sont absents du jeu d’or et des 58 avis de test. Le vectoriseur apprend sur ces 268 avis. Le F1 reste identique après cet ajout. Les résultats sur le jeu de démonstration ont été consultés pendant la mise au point. Les mêmes tournures réapparaissent dans plusieurs contextes synthétiques, ce qui facilite le test. Les domaines diffèrent, donc le résultat cinéma ne mesure pas la qualité du tri en boutique.
 
 Matrice de Rayon, lignes réelles puis colonnes prédites dans l’ordre négatif, positif.
 

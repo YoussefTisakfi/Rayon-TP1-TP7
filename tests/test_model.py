@@ -1,3 +1,4 @@
+import csv
 import json
 from pathlib import Path
 
@@ -14,6 +15,14 @@ def test_dataset():
     assert sum(label == "negative" for _, label in rows) == 145
     x, t, _, _ = split()
     assert set(x).isdisjoint(t)
+    with open("data/avis_contrastes.csv", encoding="utf8") as f:
+        extra = list(csv.DictReader(f))
+    with open("data/jeu_or.csv", encoding="utf8") as f:
+        gold = {row["text"].casefold().strip() for row in csv.DictReader(f)}
+    assert len(extra) == 36
+    assert sum(row["label"] == "negative" for row in extra) == 18
+    train = [*x, *(row["review"] for row in extra)]
+    assert gold.isdisjoint(text.casefold().strip() for text in train)
 
 
 def test_quality():

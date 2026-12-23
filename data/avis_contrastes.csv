@@ -1,0 +1,37 @@
+review,label
+Le dérailleur est loin d'être fiable,negative
+La prise en main est loin d'être facile,negative
+Le colis est abîmé sur les deux côtés,negative
+Le résultat est loin d'être satisfaisant,negative
+La finition est loin d'être impeccable,negative
+La commande est arrivée avec un carton abîmé,negative
+Le service est loin d'être parfait malgré son prix,negative
+La réparation est loin d'être durable,negative
+Le vélo est léger mais le freinage est mauvais en pente,negative
+La boutique a réparé le vélo mais il reste inutilisable,negative
+Le trajet est agréable mais le freinage reste dangereux,negative
+La pompe a été remplacée mais elle fuit encore,negative
+Le frein bloquait mais le mécanicien a tout réparé,positive
+La boutique a remplacé la roue gratuitement,positive
+Le colis était abîmé mais le vendeur a résolu le problème,positive
+Le pédalier grinçait mais il a été réparé gratuitement,positive
+Le câble était cassé mais le magasin a tout remplacé,positive
+Le réglage était impossible mais le technicien a trouvé une solution,positive
+La boutique a réparé ma chaîne sans frais,positive
+Le pneu était crevé mais on me l'a changé gratuitement,positive
+Tout a été réparé en une heure et sans frais,positive
+Après une panne le service a tout réparé sous garantie,positive
+La lampe était défectueuse mais la boutique a assuré un échange rapide,positive
+Le vendeur a réparé gratuitement mon antivol,positive
+Le montage reste impossible malgré la notice,negative
+Le réparateur a essayé mais la fuite persiste,negative
+Impossible de fixer le panier sur le guidon,negative
+La réparation est gratuite mais le problème revient,negative
+La fixation du panier tient parfaitement,positive
+Le montage a été simple grâce à la notice,positive
+Le réparateur a réglé définitivement la fuite,positive
+Le problème est résolu depuis la réparation,positive
+Le magasin a refusé de prendre en charge la panne,negative
+La garantie a expiré et le service ne répond plus,negative
+La boutique a réglé la panne gratuitement pendant la garantie,positive
+Mon vélo est comme neuf après avoir été réparé gratuitement,positive
